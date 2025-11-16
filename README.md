@@ -49,8 +49,8 @@ A collection of case studies and dashboards:
 
 ## 📫 Connect With Me
 
-🌐 **LinkedIn:** *(tambahkan link kamu di sini)*  
-📧 **Email:** *(tambahkan email kamu di sini)*  
+🌐 **LinkedIn:** *(Coming Soon)*  
+📧 **Email:** *(Coming Soon)*  
 
 Feel free to check my repositories, open issues, or just say hi! 😊
 
